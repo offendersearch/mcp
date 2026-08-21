@@ -1,0 +1,8 @@
+# Offendersearch MCP server — deps only for the MCP proxy service.
+#
+# The server is a thin proxy over the deployed REST API; it does NOT import the
+# scraping engine (packages/*), so its dependency surface is intentionally tiny.
+
+mcp>=1.9,<2          # official Model Context Protocol Python SDK (FastMCP + transports)
+httpx>=0.27          # async HTTP client used to call the upstream API
+uvicorn[standard]>=0.27  # ASGI server for the streamable-HTTP transport (Cloud Run)
