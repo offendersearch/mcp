@@ -96,3 +96,13 @@ Client config for a hosted instance (per-request key, no env secret):
 - API docs: https://offendersearch.app/docs
 - OpenAPI: https://offendersearch.app/openapi.json
 - MCP page: https://offendersearch.app/mcp-server
+
+## Offendersearch resources
+
+- [Sex offender registry search](https://offendersearch.app/) — search every US registry from one dashboard, free tier included
+- [Sex offender statistics by state](https://offendersearch.app/sex-offender-statistics) — ranked counts and per-1,000-resident rates for all 56 US jurisdictions
+- [Open data downloads](https://offendersearch.app/data) — free aggregate CSVs (by state and by city)
+- [Background check API documentation](https://offendersearch.app/docs) — REST reference, normalized record schema, quickstarts
+- [State registry guides](https://offendersearch.app/sex-offender-registry) — how each state's registry works and how to search it
+- [MCP server guide](https://offendersearch.app/mcp-server) — hosted endpoint, Claude Desktop and ChatGPT connector setup
+- [API pricing](https://offendersearch.app/pricing) — metered, $0.15 per call, volume tiers
