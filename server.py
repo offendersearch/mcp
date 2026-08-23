@@ -32,6 +32,7 @@ from typing import Annotated, Any, Literal
 
 import httpx
 from mcp.server.fastmcp import Context, FastMCP
+from mcp.server.transport_security import TransportSecuritySettings
 from pydantic import Field
 
 # --------------------------------------------------------------------------- #
@@ -54,16 +55,20 @@ HTTP_TIMEOUT_S = float(os.environ.get("OFFENDERSEARCH_HTTP_TIMEOUT", "60"))
 mcp = FastMCP(
     "offendersearch",
     instructions=(
-        "Search United States sex-offender registries (all 50 states, DC, the 5 "
-        "territories, and the national NSOPW source — 58 registries total). Use "
+        "Search United States sex-offender registries — all 50 states, DC, and "
+        "the US territories, 58 registries total. Use "
         "search_offenders for one person/location lookup, batch_search for many "
         "at once, and get_registry_coverage to see which registries are covered "
         "and their health. Results are scored (matchConfidence), de-duplicated "
         "across registries, and carry per-source provenance the agent can cite. "
-        "This data is for lawful use only; several jurisdictions restrict "
-        "commercial use."
+        "This data is for lawful use only."
     ),
     stateless_http=True,
+    # Hosted remote server: keep DNS-rebinding protection on, but teach it
+    # the real mapped domain (the default allowlist is localhost-only).
+    transport_security=TransportSecuritySettings(
+        allowed_hosts=["mcp.offendersearch.app", "mcp.offendersearch.app:443"],
+    ),
 )
 
 

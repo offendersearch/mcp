@@ -89,8 +89,7 @@ Client config for a hosted instance (per-request key, no env secret):
   `warnings[0]` rather than reporting a clean "no match".
 - A match is a **candidate**, not an identification — verify DOB and photograph.
 - Results are public-record data and **not a consumer report**; do not use them for
-  FCRA-covered decisions without appropriate process. Several jurisdictions restrict
-  commercial use — see `get_registry_coverage`.
+  FCRA-covered decisions without appropriate process.
 
 ## More
 
