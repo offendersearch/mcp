@@ -1,7 +1,7 @@
 # Offendersearch MCP Server
 
-Search **all 58 US sex-offender registries** — every state, DC, the US territories,
-the tribal registries and the national NSOPW source — from any MCP client: Claude
+Search **all 58 US sex-offender registries** — every US state, DC and the
+territories — from any MCP client: Claude
 Desktop, Claude Code, or any agent runtime that speaks the
 [Model Context Protocol](https://modelcontextprotocol.io).
 

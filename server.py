@@ -165,7 +165,7 @@ async def search_offenders(
     ] = None,
     jurisdictions: Annotated[
         list[str] | None,
-        Field(description="Registry codes to query (e.g. ['IL','NSOPW']). Omit/null = ALL 58 registries. See get_registry_coverage for codes."),
+        Field(description="Registry codes to query (e.g. ['IL','TX']). Omit/null = ALL 58 registries. See get_registry_coverage for codes."),
     ] = None,
     match: Annotated[
         Literal["strict", "balanced", "broad"],
@@ -339,7 +339,7 @@ async def get_registry_coverage(ctx: Context) -> dict:
     check per-registry freshness/health before relying on a result.
 
     Returns: { count, registries: [ SourceInfo ] } where each SourceInfo is:
-      - id: registry code (e.g. 'IL', 'NSOPW', 'PR')
+      - id: registry code (e.g. 'IL', 'TX', 'PR')
       - name: human-readable registry name
       - covers: [state codes] a registry covers ('*' = national / all)
       - scope: 'state' | 'national'
