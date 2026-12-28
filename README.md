@@ -1,5 +1,7 @@
 # Offendersearch MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-offendersearch-mcp-a4176bc2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-offendersearch-mcp-a4176bc2)
+
 Search **all 58 US sex-offender registries** — every US state, DC and the
 territories — from any MCP client: Claude
 Desktop, Claude Code, or any agent runtime that speaks the
